@@ -14,7 +14,8 @@ The site before you is GitHub, it is, long story short, the greatest platform to
 
 In Daenil's case, the Wiki Git feature will be used to show how to use the bot. As time passes, and Daenil gets new cool commands, the Wiki will also be updated, and the Legacy of the Quel'dorei members notified.
 
-To browse through the Wiki pages about Daenil, just click on the links at the right side of the GitHub site: 
+To browse through the Wiki pages about Daenil, just click on the links at the top right side of the GitHub site: 
 
+![](https://cdn.discordapp.com/attachments/614802509042810890/696460791456595968/unknown.png)
 ## Acknowledgement 
 We thank [Ramavatarama-o-Rama](https://ramavatarama-o-rama.tumblr.com/) for conceding the art used by Ranger Daenil profile.
