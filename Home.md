@@ -12,7 +12,7 @@ When hearing it for the first time, you might think that it's too little, but in
 # Wiki
 The site before you is GitHub, it is, long story short, the greatest platform to share/store software projects like Daenil. This site has the feature *Wiki*, which is a simple way to use or make series of Wiki-like articles.
 
-In Daenil's case, the Wiki Git feature will be used to show how to use the bot. As time passes, and Daenil gets new cool commands, the Wiki will also be updated, and our members at the Legacy of the Quel'dorei notified.
+In Daenil's case, the Wiki Git feature will be used to show how to use the bot. As time passes, and Daenil gets new cool commands, the Wiki will also be updated, and the Legacy of the Quel'dorei members notified.
 
 # Acknowledgement 
 We thank [Ramavatarama-o-Rama](https://ramavatarama-o-rama.tumblr.com/) for conceding the art used by Ranger Daenil profile.
