@@ -12,10 +12,10 @@ With the `!fielda` is the command to add fields to embeds, its parameters:
 
 | Name  | Description | Example |
 | - | - | - |
-| `<embed_call>` | Indicates which embed you want to add the field. Always the first word after `!fielda`. | `wiki` |
-| `field_name <text>` | Represents the name of the field. It is also used by Daenil to identify the field, as you type the name the of field when you want to indicate the field to be edited/deleted. This parameter also is portrayed in the embed as the title of the field. | `field_name Name of the Field` |
-| `field_descri <text>` | This parameter refer to the content of the field. | `field_descri Description of the field. A block of text with content referring, somehow, to the name of the field.` |
-| `field_line [True/False]` | Optional parameter, it indicates if you want this field to be put side-by-side with the next field **if** the next field also happens to be a `field_line True` field as well. If not explicitly used, Daenil will consider it ~an act of treason~ `field_line False`.| `field_line True` |
+|`<embed_call>`|Indicates which embed you want to add the field. Always the first word after `!fielda`.|`wiki`|
+|`field_name <text>`|Represents the name of the field. It is also used by Daenil to identify the field, as you type the name the of field when you want to indicate the field to be edited/deleted. This parameter also is portrayed in the embed as the title of the field.|`field_name Name of the Field`|
+|`field_descri <text>`|This parameter refer to the content of the field.|`field_descri Description of the field. A block of text with content referring, somehow, to the name of the field.`|
+|`field_line [True/False]`|Optional parameter, it indicates if you want this field to be put side-by-side with the next field **if** the next field also happens to be a `field_line True` field as well. If not explicitly used, Daenil will consider it ~an act of treason~ `field_line False`.|`field_line True`|
 
 Here is an example of `!fielda`:
 > ![](https://cdn.discordapp.com/attachments/614802509042810890/696766127186903070/unknown.png)
