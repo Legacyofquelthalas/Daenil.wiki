@@ -1,0 +1,10 @@
+**Menu** 📃
+* [🏡](https://github.com/Legacyofquelthalas/Daenil/wiki)  [Home](https://github.com/Legacyofquelthalas/Daenil/wiki) 
+* [📥](https://github.com/Legacyofquelthalas/Daenil/wiki/Embeds) [Embeds](https://github.com/Legacyofquelthalas/Daenil/wiki/Embeds)
+  * [Commands](https://github.com/Legacyofquelthalas/Daenil/wiki/Commands)
+  * [Parameters](https://github.com/Legacyofquelthalas/Daenil/wiki/Embed-Parameters)
+  * [Mod-only](https://github.com/Legacyofquelthalas/Daenil/wiki/Modonly)
+  * [Fields](https://github.com/Legacyofquelthalas/Daenil/wiki/Fields)
+* [👮](https://github.com/Legacyofquelthalas/Daenil/wiki/Moderation) [Moderation](https://github.com/Legacyofquelthalas/Daenil/wiki/Moderation)
+* [☎️](https://github.com/Legacyofquelthalas/Daenil/wiki/Summon) [Summon](https://github.com/Legacyofquelthalas/Daenil/wiki/Summon)
+* [🛠️](https://github.com/Legacyofquelthalas/Daenil/wiki/Summon) [In-development](https://github.com/Legacyofquelthalas/Daenil/wiki/Summon)
