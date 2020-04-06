@@ -71,4 +71,11 @@ To edit a field is very simple, indicate the embed where the field is (`embed_ca
 
 Exemple: 
 > ![](https://cdn.discordapp.com/attachments/614802509042810890/696808626777620501/unknown.png)
-### Remove
+
+## `!fieldr <embed_call> <field_name>`
+> **Alias:** `fielde`, `fieldedit`, `field-edit`, `fieldEdit`
+
+This command deletes a field from an embed. You just need to indicate the embed the field is on, and then the name of the field to be deleted.
+
+Exemple:
+> ![](https://cdn.discordapp.com/attachments/614802509042810890/696810614898556959/unknown.png)
