@@ -17,5 +17,8 @@ In Daenil's case, the Wiki Git feature will be used to show how to use the bot. 
 To browse through the Wiki pages about Daenil, just click on the links at the top right side of the GitHub site: 
 
 ![](https://cdn.discordapp.com/attachments/614802509042810890/696460791456595968/unknown.png)
+
+## Reading the wiki
+
 ## Acknowledgement 
 We thank [Ramavatarama-o-Rama](https://ramavatarama-o-rama.tumblr.com/) for creating and conceding the art used by the Ranger Daenil profile.
