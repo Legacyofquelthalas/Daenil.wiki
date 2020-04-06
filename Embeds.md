@@ -10,6 +10,7 @@ Ranger Daenil can create and manipulate embeds from the Legacy of the Quel'dorei
 ## Create
 ### Edit
 ### Delete
+### Add Countdown
 ## Fields
 ### Add
 ### Edit
