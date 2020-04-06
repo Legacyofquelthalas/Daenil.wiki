@@ -73,7 +73,7 @@ Exemple:
 > ![](https://cdn.discordapp.com/attachments/614802509042810890/696808626777620501/unknown.png)
 
 ## `!fieldr <embed_call> <field_name>`
-> **Alias:** `fieldedit`, `field-edit`, `fieldEdit`
+> **Alias:** `!fieldrem`, `!fieldremove`, `!fielddelete`
 
 This command deletes a field from an embed. You just need to indicate the embed the field is on, and then the name of the field to be deleted.
 
