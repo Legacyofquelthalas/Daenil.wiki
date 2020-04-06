@@ -25,7 +25,10 @@ When calling this command, you can also add all the parameters you want the embe
 To know about those parameters, like `embed_image`, read the subsection Parameters. You obviously need to note that the only mandatory parameter is the embed_call <keyword>, you just add the extra parameters like `embed_descri` or `embed_thumbnail` if you don't want your embed to be an empty standart Legacy of the Quel'dorei embed.
 
 ## `!<embed_call> embed_edit [parameter 1] [value 1] (...)`
+This command is both, if you want to construct an embed giving one parameter after the other, or, if you simply want to correct a previous information on an embed. 
 
+Example, considering there is a `!wiki` embed accessible to you: 
+> ![](https://cdn.discordapp.com/attachments/614802509042810890/696535600987373629/unknown.png)
 
 ### Delete
 ### Add Countdown
