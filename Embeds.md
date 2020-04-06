@@ -8,12 +8,12 @@ Embeds are blocks of organized text, these blocks have the content of their stru
 Ranger Daenil can create and manipulate embeds from the Legacy of the Quel'dorei server without the member writing lines of code or leaving discord. 
 
 # Embeds Table of Content
-| Name | Description |
-|-|-|
-|[Commands](https://github.com/Legacyofquelthalas/Daenil/wiki/Commands) | Create, edit and delete embeds. |
-|[Parameters](https://github.com/Legacyofquelthalas/Daenil/wiki/Embed-Parameters) | All parameters of an embed that Daenil can manipulate. |
-|[Modonly](https://github.com/Legacyofquelthalas/Daenil/wiki/Modonly) | Closing an embed to be edited by normal users. |
-|[Fields](https://github.com/Legacyofquelthalas/Daenil/wiki/Fields) | Adding fields to embeds.|
+| | Name | Description |
+|-|-|-|
+1.|[Commands](https://github.com/Legacyofquelthalas/Daenil/wiki/Commands) | Create, edit and delete embeds. |
+2.|[Parameters](https://github.com/Legacyofquelthalas/Daenil/wiki/Embed-Parameters) | All parameters of an embed that Daenil can manipulate. |
+3.|[Modonly](https://github.com/Legacyofquelthalas/Daenil/wiki/Modonly) | Closing an embed to be edited by normal users. |
+4.|[Fields](https://github.com/Legacyofquelthalas/Daenil/wiki/Fields) | Adding fields to embeds.|
 
 
 
