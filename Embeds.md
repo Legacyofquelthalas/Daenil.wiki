@@ -70,5 +70,5 @@ Here is an example of `!fielda`:
 To edit a field is very simple, indicate the embed where the field is (`embed_call`), the name of the field to be edited (`embed_name`), and then define which field parameters you want to change in the field, just as if you're going to create one field. 
 
 Exemple: 
-> ![](https://cdn.discordapp.com/attachments/614802509042810890/696804152684314644/unknown.png)
+> ![](https://cdn.discordapp.com/attachments/614802509042810890/696808626777620501/unknown.png)
 ### Remove
