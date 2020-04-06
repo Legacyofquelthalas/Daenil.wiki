@@ -64,5 +64,11 @@ With the `!fielda` is the command to add fields to embeds, its parameters:
 Here is an example of `!fielda`:
 > ![](https://cdn.discordapp.com/attachments/614802509042810890/696766127186903070/unknown.png)
 
-### Edit
+## `!fielde <embed_call> <embed_name> [parameter 1] [value 1]`
+> **Alias:** `fieldedit`, `field-edit`, `fieldEdit`
+
+To edit a field is very simple, indicate the embed where the field is (`embed_call`), the name of the field to be edited (`embed_name`), and then define which field parameters you want to change in the field, just as if you're going to create one field. 
+
+Exemple: 
+> ![](https://cdn.discordapp.com/attachments/614802509042810890/696804152684314644/unknown.png)
 ### Remove
