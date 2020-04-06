@@ -1,5 +1,5 @@
 **Important Links**
-* [Discord Invite](https://discordapp.com/invite/jsfDcZx) 📨
+* [Discord Invite 📨](https://discordapp.com/invite/jsfDcZx) 
 * [High Elven Handbook](https://highelves.carrd.co/) 📘
 * [High Elven Petition to Blizzard](https://www.change.org/p/high-elven-petition-to-ion-hazzikostas) 📜
 * [Alurna Manifest](https://www.facebook.com/notes/legacy-of-quelthalas/the-alurna-manifest-of-high-elves/1772785739696244/?__tn__=*s-R) 📝
