@@ -7,6 +7,7 @@ Ideas under tinkering or engineering phases to be implemented with Daenil.
 * Owning system for embeds.
 * Add a countdown to embeds.
 * A command to return the sender's discord avatar.
+* Display World of Warcraft data on discord.
 
 # Known Bugs
 * There is a possibility that Daenil will create your embed two times.
