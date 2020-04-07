@@ -7,4 +7,6 @@
   * [Fields](https://github.com/Legacyofquelthalas/Daenil/wiki/Fields)
 * [👮](https://github.com/Legacyofquelthalas/Daenil/wiki/Moderation) [Moderation](https://github.com/Legacyofquelthalas/Daenil/wiki/Moderation)
 * [☎️](https://github.com/Legacyofquelthalas/Daenil/wiki/Summon) [Summon](https://github.com/Legacyofquelthalas/Daenil/wiki/Summon)
+* [❄️](https://github.com/Legacyofquelthalas/Daenil/wiki/Blizzard) [Blizzard](https://github.com/Legacyofquelthalas/Daenil/wiki/Blizzard)
+* [📘](https://github.com/Legacyofquelthalas/Daenil/wiki/Handbook) [Handbook](https://github.com/Legacyofquelthalas/Daenil/wiki/Handbook) 
 * [🛠️](https://github.com/Legacyofquelthalas/Daenil/wiki/In-development) [In-development](https://github.com/Legacyofquelthalas/Daenil/wiki/In-development)
